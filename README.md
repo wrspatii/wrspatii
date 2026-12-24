@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/wrspatii/WRSPATI/blob/main/wrspati.svg" width="15%" alt="WRSPATI Logo" />
+  <img src="https://github.com/wrspatii/wrspatii/blob/main/wrspati.svg" width="15%" alt="WRSPATI Logo" />
 </div>
 
 <p align="center">
